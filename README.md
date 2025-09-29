@@ -1,0 +1,1 @@
+Ce projet présente une analyse faite sur un jeu de données provenant de la base de données 'OpenFoodFacts' dont le but est de faire une étude de faisabilité. (Cette dscription de projet sera détaillé plus tard)
